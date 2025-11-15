@@ -1,11 +1,13 @@
 package com.example.healthsensoravance
 
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.example.healthsensoravance.components.MainAppLayout
 import com.example.healthsensoravance.screens.* // Importa todas tus pantallas
+
 
 @Composable
 fun MainAppNavigation() {
@@ -15,7 +17,7 @@ fun MainAppNavigation() {
 
         NavHost(
             navController = nestedNavController,
-            startDestination = Routes.PRONOSTICO // Pestaña por defecto
+            startDestination = Routes.PRONOSTICO
         ) {
 
             composable(Routes.PRONOSTICO) {
@@ -44,18 +46,23 @@ fun MainAppNavigation() {
                 RegistrosScreen(nestedNavController, padding)
             }
             composable(Routes.ACCESIBILIDAD) {
-                AcceScreen(nestedNavController)
+                AcceScreen()
             }
             composable(Routes.PERFIL) {
-                PerfilScreen(nestedNavController)
+                PerfilScreen(modifier = Modifier)
             }
             composable(Routes.DATOS_SALUD) {
-                DatosSaludScreen(nestedNavController)
+                DatosSaludScreen()
             }
             composable(Routes.SOPORTE) {
-                SoporteScreen(nestedNavController)
+                SoporteScreen()
             }
 
         }
     }
+}
+
+@Composable
+fun AcceScreen() {
+    TODO("Not yet implemented")
 }

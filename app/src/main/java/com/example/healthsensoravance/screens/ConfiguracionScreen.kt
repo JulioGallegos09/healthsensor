@@ -31,11 +31,11 @@ fun ConfiguracionScreen(navController: NavHostController, paddingValues: Padding
             SettingItem("Editar Perfil y Contactos", Icons.Default.AccountCircle, onClick = { navController.navigate(
                 Routes.PERFIL) })
             Divider(color = Color.LightGray.copy(alpha = 0.3f))
-            SettingItem("Modificar Datos de Salud", Icons.Default.Favorite, onClick = { navController.navigate(Routes.DATOS_SALUD) })
+            //SettingItem("Modificar Datos de Salud", Icons.Default.Favorite, onClick = { navController.navigate(Routes.DATOS_SALUD) })
             Divider(color = Color.LightGray.copy(alpha = 0.3f))
             SettingItem("Soporte y Ayuda", Icons.Default.Info, onClick = { navController.navigate(Routes.SOPORTE) })
             Divider(color = Color.LightGray.copy(alpha = 0.3f))
-            SettingItem("Accesibilidad", Icons.Default.AccountCircle, onClick = { navController.navigate(Routes.ACCESIBILIDAD) })
+            //SettingItem("Accesibilidad", Icons.Default.AccountCircle, onClick = { navController.navigate(Routes.ACCESIBILIDAD) })
         }
     }
 }
