@@ -12,8 +12,8 @@ import androidx.compose.ui.unit.sp
 
 @Composable
 fun AcceScreen(modifier: Modifier = Modifier) {
-    var altoContraste by remember { mutableStateOf(false) }
-    var feedbackHaptico by remember { mutableStateOf(true) }
+    var modoObscuro by remember { mutableStateOf(false) }
+    var vibracion by remember { mutableStateOf(true) }
     var tamanoTexto by remember { mutableStateOf(16f) } // sp base
 
     LazyColumn(
@@ -47,10 +47,10 @@ fun AcceScreen(modifier: Modifier = Modifier) {
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        Text("Alto contraste")
+                        Text("Modo Obscuro")
                         Switch(
-                            checked = altoContraste,
-                            onCheckedChange = { altoContraste = it }
+                            checked = modoObscuro,
+                            onCheckedChange = { modoObscuro = it }
                         )
                     }
                     Spacer(Modifier.height(8.dp))
@@ -59,10 +59,10 @@ fun AcceScreen(modifier: Modifier = Modifier) {
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        Text("Feedback háptico")
+                        Text("Vibracion")
                         Switch(
-                            checked = feedbackHaptico,
-                            onCheckedChange = { feedbackHaptico = it }
+                            checked = vibracion,
+                            onCheckedChange = { vibracion = it }
                         )
                     }
                 }

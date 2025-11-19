@@ -61,8 +61,3 @@ fun MainAppNavigation() {
         }
     }
 }
-
-@Composable
-fun AcceScreen() {
-    TODO("Not yet implemented")
-}
