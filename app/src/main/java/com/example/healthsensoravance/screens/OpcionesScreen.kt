@@ -25,7 +25,8 @@ fun OpcionesScreen(navController: NavHostController, paddingValues: PaddingValue
             Triple("Recordatorios", Icons.Default.DateRange, Routes.RECORDATORIOS),
             Triple("QR", Icons.Default.QrCodeScanner, Routes.QR),
             Triple("Sincronizar Datos", Icons.Default.Sync, Routes.SyncData),
-            Triple("Registros", Icons.Default.Assessment, Routes.REGISTROS)
+            Triple("Registros", Icons.Default.Assessment, Routes.REGISTROS),
+            Triple("Glucosa", Icons.Default.HealthAndSafety, Routes.LECTURA_GLUCOSE)
         )
 
         val configuration = LocalConfiguration.current

@@ -15,6 +15,8 @@ package com.example.healthsensoravance
         const val SyncData = "sync-data"
         const val REGISTROS = "registros"
         const val SOPORTE = "soporte"
+        const val LECTURA_GLUCOSE = "lectura_glucosa"
+
 
 
     }

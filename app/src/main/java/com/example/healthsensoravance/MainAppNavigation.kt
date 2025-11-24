@@ -46,7 +46,7 @@ fun MainAppNavigation() {
                 RegistrosScreen(nestedNavController, padding)
             }
             composable(Routes.ACCESIBILIDAD) {
-                AcceScreen()
+                AcceScreen(nestedNavController, padding)
             }
             composable(Routes.PERFIL) {
                 PerfilScreen(modifier = Modifier)
@@ -56,6 +56,9 @@ fun MainAppNavigation() {
             }
             composable(Routes.SOPORTE) {
                 SoporteScreen()
+            }
+            composable(Routes.LECTURA_GLUCOSE) {
+                LecturaGlucosaScreen(nestedNavController, padding)
             }
 
         }

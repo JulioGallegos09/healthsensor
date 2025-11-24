@@ -74,7 +74,6 @@ fun AcceScreen(modifier: Modifier = Modifier) {
                 Column(Modifier.padding(16.dp)) {
                     Text("Subtítulos y descripciones")
                     Spacer(Modifier.height(8.dp))
-                    // Sin iconos ni llamadas al sistema aqui para aislar el problema
                     AssistChip(onClick = { /* abrir ajustes del SO */ }, label = { Text("Abrir ajustes del sistema") })
                 }
             }
